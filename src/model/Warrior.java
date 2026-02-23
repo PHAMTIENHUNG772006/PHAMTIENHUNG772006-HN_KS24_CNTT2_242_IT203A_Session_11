@@ -4,9 +4,11 @@ import service.ISkill;
 
 public class Warrior extends GameCharacter implements ISkill {
     private int armor;
+    private double limitHp;
     public Warrior(String name, int hp, int attackPower, int armor) {
         super(name, hp, attackPower);
         this.armor = armor;
+        this.limitHp = super.getHp() * 0.1;
     }
 
     public int getArmor() {
@@ -27,7 +29,7 @@ public class Warrior extends GameCharacter implements ISkill {
 
     @Override
     public void useUltimate(GameCharacter target) {
-        if (this.getHp() <= 10){
+        if (this.getHp() <= limitHp){
             System.out.println("Lượng máu hiện tại không đủ để sử dụng 'Đấm ngàn cân'\n");
         }else {
             target.takeDamage(super.getAttackPower() * 2);
