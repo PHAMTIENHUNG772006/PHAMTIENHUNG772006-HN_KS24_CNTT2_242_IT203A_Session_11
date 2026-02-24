@@ -43,6 +43,6 @@ public class Mage extends GameCharacter implements ISkill {
 
     @Override
     public void displayInfo(){
-        System.out.printf("[Pháp sư] Name : %-10s | Sức tấn công %-5d | Máu : %-5d | Mana %-5d \n",this.getName(),this.getAttackPower(),this.getHp(),this.getMana());
+        System.out.printf("%-12s Name : %-15s | Sức tấn công %-5d | Máu : %-5d | Mana %-5d \n","[Pháp sư]",this.getName(),this.getAttackPower(),this.getHp(),this.getMana());
     }
 }

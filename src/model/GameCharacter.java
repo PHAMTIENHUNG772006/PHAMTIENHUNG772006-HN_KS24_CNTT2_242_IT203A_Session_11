@@ -41,15 +41,9 @@ public abstract class GameCharacter {
 
     public void takeDamage(int amount){
         this.hp -= amount;
-        if (this.hp <= 0){
-            this.hp = 0;
-            System.out.printf("%s đã bị hạ gục ", name);
-        }
     }
 
     public void displayInfo(){
-        System.out.println("Thông tin NPC : " + "\n" + "Tên : " + this.name + "\n" + "HP : " + this.hp + "\n" + "Sức tấn công : " + this.attackPower);
+        System.out.printf("%-12s Name : %-15s | Sức tấn công %-5d | Máu : %-5d \n","[Goblin]",this.getName(),this.getAttackPower(),this.getHp());
     }
-
-
 }

@@ -52,6 +52,6 @@ public class Warrior extends GameCharacter implements ISkill {
 
     @Override
     public void displayInfo(){
-        System.out.printf("[Chiến binh] Name : %-10s | Sức tấn công %-5d | Máu : %-5d | Giáp %-5d \n",this.getName(),this.getAttackPower(),this.getHp(),this.getArmor());
+        System.out.printf("%-10s Name : %-15s | Sức tấn công %-5d | Máu : %-5d | Giáp %-5d \n","[Chiến binh]",this.getName(),this.getAttackPower(),this.getHp(),this.getArmor());
     }
 }
